@@ -4,6 +4,7 @@ This API allows ingest of events into the Data Cortex analytics engine.
 
 # Standard Call Arguments
 All calls have these common parameters:
+
 **app_name** - _string_ - The name of the application
 
 **app_ver** - _string_ - The version of the application

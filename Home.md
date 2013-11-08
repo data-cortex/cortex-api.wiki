@@ -9,7 +9,7 @@ All calls have these common parameters:
 
 **app_ver** - _string_ - The version of the application
 
-**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for Browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.
+**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for Browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 64 characters and should be limited to A-Z a-z 0-9 + / =
 
 **device_type** - _string_ 
 
@@ -21,6 +21,12 @@ All calls have these common parameters:
         android_tablet - For Android Tablets
 
 **os** - _string_ - The OS of the device
+
+        ios - For iOS
+        android - For Android, Kindle, etc.
+        windows - For Windows
+        windows_phone - For Windows Phone
+        osx - For Mac OSX
 
 **os_ver** - _string_ - The OS version
 

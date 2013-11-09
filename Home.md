@@ -1,6 +1,14 @@
-Welcome to the Data Cortex API.
+Welcome to the Data Cortex API version 1.
 
 This API allows ingest of events into the Data Cortex analytics engine.
+
+# API Endpoint
+
+All calls are made on the standard data ingestion endpoint:
+
+`https://api.data-cortex.com/<org>/1/`
+
+`<org>` should be replaced with the organization abbreviation given to you.
 
 # Standard Call Arguments
 All calls have these common parameters:
@@ -38,6 +46,8 @@ All calls have these common parameters:
 
 
 # Installation Track
+
+`POST /<org>/1/install`
 
 Includes all the standard call arguments.  In addition should have the following.
 

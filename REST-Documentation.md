@@ -17,13 +17,13 @@ All calls have these common parameters:
 
 **app_ver** - _string_ - The version of the application.  16 character maximum.
 
-**user_tag** - _string_ - (optional) A unique ID for the user.  Should only be inserted if the application is able to determine a unique stable user identity.
+**user_tag** - _string_ - (optional) A unique ID for the user.  Should only be inserted if the application is able to determine a unique stable user identity.  User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique.  62 character maximum.
 
 **fb_id** - _string_ - (optional) The facebook ID of the user.
 
 **game_center_id** - _string_ - (optional) The iOS Game Center ID.
 
-**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 64 characters and should be limited to A-Z a-z 0-9 + / =
+**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 62 characters and should be limited to A-Z a-z 0-9 + / =
 
 **device_type** - _string_ - type of device. 16 character max. Ex:
 

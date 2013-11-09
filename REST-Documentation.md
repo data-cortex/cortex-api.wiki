@@ -27,9 +27,7 @@ All calls have these common parameters:
 
 **device_type** - _string_ - type of device. 16 character max. Ex:
 
-        desktop
-        iphone,iphone3g,iphone4,iphone4s,iphone5,iphone5s,iphone5c
-        android
+        desktop, iphone, iphone3g, iphone4, iphone5s, iphone5c, android
 
 **os** - _string_ - The OS of the device. 16 character max. Ex:
 

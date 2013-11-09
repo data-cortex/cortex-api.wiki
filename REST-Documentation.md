@@ -45,6 +45,8 @@ All calls have these common parameters:
 
 **kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
 
+**int1,int2,int3,int4** - _int_ - (optional) Values for the event.
+
 # Installation Track
 
     POST /<org>/1/install
@@ -68,3 +70,17 @@ Includes all the standard call arguments.  In addition should have the following
 Includes all the standard call arguments.  In addition should have the following.
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event.  Should be in UTC. (ex. 2013-11-07T10:42Z)
+
+# Economy Track
+
+    POST /<org>/1/economy
+
+Includes all the standard call arguments.  In addition should have the following.
+
+**event_datetime** - _string_ - ISO 8601 date and time of the event.  Should be in UTC. (ex. 2013-11-07T10:42Z)
+
+**spend_amount** - _number_ - Amount of spend
+
+**spend_currency** - _string_ - Currency of the spend event.  Currency values that match real world currencies will be automatically converted to USD in the analytics.
+
+**spend_type** - _string_ - (optional) Type of spend

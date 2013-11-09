@@ -25,28 +25,25 @@ All calls have these common parameters:
 
 **device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 64 characters and should be limited to A-Z a-z 0-9 + / =
 
-**device_type** - _string_ 
+**device_type** - _string_ - type of device. 16 character max. Ex:
 
-        desktop - For desktop browsers
-        iphone - For iPhone
-        ipod - For iPod
-        ipad - For iPad
-        android - For Android
-        android_tablet - For Android Tablets
+        desktop
+        iphone,iphone3g,iphone4,iphone4s,iphone5,iphone5s,iphone5c
+        android
 
-**os** - _string_ - The OS of the device
+**os** - _string_ - The OS of the device. 16 character max. Ex:
 
-        ios - For iOS
-        android - For Android, Kindle, etc.
-        windows - For Windows
-        windows_phone - For Windows Phone
-        osx - For Mac OSX
+        ios, osx, windows
 
-**os_ver** - _string_ - The OS version
+**os_ver** - _string_ - The OS version. 16 character max.
+
+**browser** - _string_ - (optional) The browser in use.  16 character max.
+
+**browser_ver** - _string_ - (optional) The browser version.  16 character max.
 
 **country** - _string_ - (optional) The 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location.
 
-**language** - _string_ - The 2 letter ISO 639-1 language code 
+**language** - _string_ - The 2 letter ISO 639-1 language code.
 
 **kingdom,phylum,class,order,family,genus,species** - _string_ - Taxonomy of the event. 32 character max per tag.  All are optional.
 

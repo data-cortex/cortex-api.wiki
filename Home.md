@@ -13,9 +13,9 @@ All calls are made on the standard data ingestion endpoint:
 # Standard Call Arguments
 All calls have these common parameters:
 
-**app_name** - _string_ - The name of the application
+**api_key** - _string_ - The api key specific to this application.  Applications can have more than 1 API key, but can not be shared between applications.
 
-**app_ver** - _string_ - The version of the application
+**app_ver** - _string_ - The version of the application.  16 character maximum.
 
 **device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for Browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 64 characters and should be limited to A-Z a-z 0-9 + / =
 

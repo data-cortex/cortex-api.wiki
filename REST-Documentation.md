@@ -43,8 +43,7 @@ All calls have these common parameters:
 
 **language** - _string_ - The 2 letter ISO 639-1 language code.
 
-**kingdom,phylum,class,order,family,genus,species** - _string_ - Taxonomy of the event. 32 character max per tag.  All are optional.
-
+**kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
 
 # Installation Track
 

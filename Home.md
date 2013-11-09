@@ -17,7 +17,13 @@ All calls have these common parameters:
 
 **app_ver** - _string_ - The version of the application.  16 character maximum.
 
-**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for Browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 64 characters and should be limited to A-Z a-z 0-9 + / =
+**user_tag** - _string_ - (optional) A unique ID for the user.  Should only be inserted if the application is able to determine a unique stable user identity.
+
+**fb_id** - _string_ - (optional) The facebook ID of the user.
+
+**gamecenter_id** - string_ - (optional) The iOS Game Center ID.
+
+**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 64 characters and should be limited to A-Z a-z 0-9 + / =
 
 **device_type** - _string_ 
 

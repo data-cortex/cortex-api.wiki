@@ -47,4 +47,4 @@ Includes all the standard call arguments.  In addition should have the following
 
 Includes all the standard call arguments.  In addition should have the following.
 
-**event_date** - _string_ - ISO date of installation.
+**event_date** - _string_ - ISO date of usage.

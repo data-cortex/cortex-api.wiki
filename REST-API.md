@@ -57,7 +57,7 @@ All calls have these common parameters:
 
 Includes all the standard call arguments.  In addition should have the following.
 
-**event_datetime** - _string_ - ISO date and time of installation.
+**event_datetime** - _string_ - ISO 8601 date and time of usage.  Should be in UTC. (ex. 2013-11-07T10:42Z)
 
 # Usage Track
 
@@ -65,7 +65,7 @@ Includes all the standard call arguments.  In addition should have the following
 
 Includes all the standard call arguments.  In addition should have the following.
 
-**event_date** - _string_ - ISO date of usage.
+**event_date** - _string_ - ISO 8601 date of usage.  (ex. 2013-11-07)
 
 # Event Track
 
@@ -73,4 +73,4 @@ Includes all the standard call arguments.  In addition should have the following
 
 Includes all the standard call arguments.  In addition should have the following.
 
-**event_datetime** - _string_ - ISO date of usage.
+**event_datetime** - _string_ - ISO 8601 date and time of the event.  Should be in UTC. (ex. 2013-11-07T10:42Z)

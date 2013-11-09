@@ -6,7 +6,7 @@ This API allows ingest of events into the Data Cortex analytics engine.
 
 All calls are made on the standard data ingestion endpoint:
 
-`https://api.data-cortex.com/<org>/1/`
+    https://api.data-cortex.com/<org>/1/
 
 `<org>` should be replaced with the organization abbreviation given to you.
 
@@ -47,7 +47,7 @@ All calls have these common parameters:
 
 # Installation Track
 
-`POST /<org>/1/install`
+    POST /<org>/1/install
 
 Includes all the standard call arguments.  In addition should have the following.
 
@@ -55,6 +55,16 @@ Includes all the standard call arguments.  In addition should have the following
 
 # Usage Track
 
+    POST /<org>/1/usage
+
 Includes all the standard call arguments.  In addition should have the following.
 
 **event_date** - _string_ - ISO date of usage.
+
+# Event Track
+
+    POST /<org>/1/event
+
+Includes all the standard call arguments.  In addition should have the following.
+
+**event_datetime** - _string_ - ISO date of usage.

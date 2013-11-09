@@ -4,4 +4,6 @@ This documentation covers the data ingestion API for the Data Cortex analytics s
  
 [REST Documentation](wiki/REST-Documentation)
 
+[Javascript SDK Documentation](wiki/JS-SDK-Documentation)
+
 

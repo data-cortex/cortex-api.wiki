@@ -1,5 +1,4 @@
-
 Welcome to the Data Cortex API documentation.
 
-[REST Documentation](REST API)
+[REST Documentation](REST Documentation)
 

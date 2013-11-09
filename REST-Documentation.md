@@ -45,7 +45,7 @@ All calls have these common parameters:
 
 **kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
 
-**int1,int2,int3,int4** - _int_ - (optional) Values for the event.
+**float1,float2,float3,float4** - _number_ - (optional) Values for the event.
 
 # Installation Track
 
@@ -81,6 +81,6 @@ Includes all the standard call arguments.  In addition should have the following
 
 **spend_amount** - _number_ - Amount of spend
 
-**spend_currency** - _string_ - Currency of the spend event.  Currency values that match real world currencies will be automatically converted to USD in the analytics.
+**spend_currency** - _string_ - Currency of the spend event.  Real world currencies should use ISO 4217 currency codes, i.e. USD, EUR, GBP.  Real world values will be converted to USD for the analytics using the average daily exchange rate for that day.  Virtual currencies should make sure they do not overlap with ISO 4217 currency codes; the best way to do this is generally to make virtual currencies all lower case.  16 character maximum.
 
-**spend_type** - _string_ - (optional) Type of spend
+**spend_type** - _string_ - (optional) Type of spend.

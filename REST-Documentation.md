@@ -16,7 +16,7 @@ Calls to the API are made with a POST to the API endpoint.
 
 **\<time\>** - _string_ - ISO 8601 date and time of usage in UTC.  This is the time the request is sent.
 
-The request should contain a JSON body. The client should be sure to set the the Content-Type header to "applicaiton/json".
+The request should contain a JSON body. The client should be sure to set the the Content-Type header to "application/json".
 
 The body should have the following structure:
 

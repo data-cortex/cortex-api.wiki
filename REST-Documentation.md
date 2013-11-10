@@ -6,12 +6,22 @@ This API allows ingest of events into the Data Cortex analytics engine.
 
 All calls are made on the standard data ingestion endpoint:
 
-    https://api.data-cortex.com/<org>/1/
+    https://api.data-cortex.com/<org>/1/track
 
 `<org>` should be replaced with the organization abbreviation given to you.
 
-# Standard Call Arguments
-All calls have these common parameters:
+# Standard Call Structure
+
+The body of the request should have the following structure:
+
+    {
+      /* common properties */
+      "api_key": "xxxx",
+      /* ... */
+      "events": [ ... ]
+    }
+
+# Common Properties
 
 **api_key** - _string_ - The api key specific to this application.  Applications can have more than 1 API key, but can not be shared between applications.
 
@@ -42,6 +52,11 @@ All calls have these common parameters:
 **country** - _string_ - (optional) The 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location.
 
 **language** - _string_ - The 2 letter ISO 639-1 language code.
+
+**events** - _list_ - A list of events.  Each event is a dictionary containing several properties specific to that event.
+
+# Comment Event Specific Properties
+All calls have these common properties:
 
 **kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
 

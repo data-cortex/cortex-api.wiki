@@ -32,14 +32,14 @@ The events list must have at least one item in the list.  It may have up to 100 
 # Response
 The API responds with the following depending on the result.
 
-## Success
+**Success**
 Events have been successfully processed.
 
      HTTP/1.1 200 OK
      
      OK
 
-## Auth Failure
+**Auth Failure**
 
      HTTP/1.1 403 OK
      

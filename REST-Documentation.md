@@ -3,14 +3,16 @@ Welcome to the Data Cortex API version 1.
 This API allows ingest of events into the Data Cortex analytics engine.
 
 # API Endpoint
-
 All calls are made on the standard data ingestion endpoint:
 
     https://api.data-cortex.com/<org>/1/track
 
 `<org>` should be replaced with the organization abbreviation given to you.
 
-# Standard Call Structure
+# API Call
+Calls to the API are made with a POST to the API endpoint.
+
+    POST /<org>/1/track
 
 The body of the request should have the following structure:
 

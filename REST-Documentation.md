@@ -32,18 +32,23 @@ The events list must have at least one item in the list.  It may have up to 100 
 # Response
 The API responds with the following depending on the result.
 
-**Success**
+### Success
 Events have been successfully processed.
 
      HTTP/1.1 200 OK
+     Content-Type: text/plain
+     Content-Length: 2
+     Date: Sun, 10 Nov 2013 04:24:17 GMT     
      
      OK
 
-**Auth Failure**
+### Auth Failure
 
-     HTTP/1.1 403 OK
-     
-     Forbidden
+     HTTP/1.1 403 Forbidden
+
+### Server Error
+
+     HTTP/1.1 500 Internal Server Error
 
 # Common Properties
 

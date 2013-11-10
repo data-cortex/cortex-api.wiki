@@ -21,6 +21,8 @@ The body of the request should have the following structure:
       "events": [ ... ]
     }
 
+The events list must have at least one item in the list.  It may have up to 100 items in the list.
+
 # Common Properties
 
 **api_key** - _string_ - The api key specific to this application.  Applications can have more than 1 API key, but can not be shared between applications.
@@ -55,7 +57,7 @@ The body of the request should have the following structure:
 
 **events** - _list_ - A list of events.  Each event is a dictionary containing several properties specific to that event.
 
-# Comment Event Specific Properties
+# Common Event Specific Properties
 All calls have these common properties:
 
 **kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
@@ -64,33 +66,33 @@ All calls have these common properties:
 
 # Installation Track
 
-    POST /<org>/1/install
-
 Includes all the standard call arguments.  In addition should have the following.
+
+**type** - _string_ - "install"
 
 **event_datetime** - _string_ - ISO 8601 date and time of usage.  Should be in UTC. (ex. 2013-11-07T10:42Z)
 
 # Usage Track
 
-    POST /<org>/1/usage
-
 Includes all the standard call arguments.  In addition should have the following.
+
+**type** - _string_ - "usage"
 
 **event_date** - _string_ - ISO 8601 date of usage.  (ex. 2013-11-07)
 
 # Event Track
 
-    POST /<org>/1/event
-
 Includes all the standard call arguments.  In addition should have the following.
+
+**type** - _string_ - "event"
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event.  Should be in UTC. (ex. 2013-11-07T10:42Z)
 
 # Economy Track
 
-    POST /<org>/1/economy
-
 Includes all the standard call arguments.  In addition should have the following.
+
+**type** - _string_ - "economy"
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event.  Should be in UTC. (ex. 2013-11-07T10:42Z)
 

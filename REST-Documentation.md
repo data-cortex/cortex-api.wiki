@@ -65,7 +65,6 @@ All calls have these common properties:
 **float1,float2,float3,float4** - _number_ - (optional) Values for the event.
 
 # Installation Track
-
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "install"
@@ -73,30 +72,27 @@ Includes all the standard call arguments.  In addition should have the following
 **event_datetime** - _string_ - ISO 8601 date and time of usage.  Should be in UTC. (ex. 2013-11-07T10:42Z)
 
 # Usage Track
-
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "usage"
 
-**event_date** - _string_ - ISO 8601 date of usage.  (ex. 2013-11-07)
+**event_date** - _string_ - ISO 8601 date of usage in UTC.  (ex. 2013-11-07)
 
 # Event Track
-
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "event"
 
-**event_datetime** - _string_ - ISO 8601 date and time of the event.  Should be in UTC. (ex. 2013-11-07T10:42Z)
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (ex. 2013-11-07T10:42Z)
 
 # Economy Track
-
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "economy"
 
-**event_datetime** - _string_ - ISO 8601 date and time of the event.  Should be in UTC. (ex. 2013-11-07T10:42Z)
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (ex. 2013-11-07T10:42Z)
 
-**spend_amount** - _number_ - Amount of spend
+**spend_amount** - _number_ - Amount of spend.
 
 **spend_currency** - _string_ - Currency of the spend event.  Real world currencies should use ISO 4217 currency codes, i.e. USD, EUR, GBP.  Real world values will be converted to USD for the analytics using the average daily exchange rate for that day.  Virtual currencies should make sure they do not overlap with ISO 4217 currency codes; the best way to do this is generally to make virtual currencies all lower case.  16 character maximum.
 

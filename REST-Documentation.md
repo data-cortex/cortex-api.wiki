@@ -52,6 +52,10 @@ Internal server error.  Clients should treat these as soft errors. Also see [use
 
      HTTP/1.1 500 Internal Server Error
 
+## Example Requests
+
+Example requests [here](wiki/REST-v1-Examples).
+
 ## Common Properties
 
 **api_key** - _string_ - The api key specific to this application.  Applications can have more than 1 API key, but can not be shared between applications.

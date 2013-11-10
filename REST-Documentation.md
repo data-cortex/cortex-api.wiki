@@ -37,9 +37,9 @@ The events list must have at least one item in the list.  It may have up to 100 
 
 **user_tag** - _string_ - (optional) A unique ID for the user.  Should only be inserted if the application is able to determine a unique stable user identity.  User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique.  62 character maximum.
 
-**fb_id** - _string_ - (optional) The facebook ID of the user.
+**fb_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. See [user anonymized data](#user-anonymized-data)
 
-**game_center_id** - _string_ - (optional) The iOS Game Center ID.
+**game_center_tag** - _string_ - (optional) The iOS Game Center ID.
 
 **device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 62 characters and should be limited to A-Z a-z 0-9 + / =
 
@@ -103,3 +103,6 @@ Includes all the standard call arguments.  In addition should have the following
 **spend_currency** - _string_ - Currency of the spend event.  Real world currencies should use ISO 4217 currency codes, i.e. USD, EUR, GBP.  Real world values will be converted to USD for the analytics using the average daily exchange rate for that day.  Virtual currencies should make sure they do not overlap with ISO 4217 currency codes; the best way to do this is generally to make virtual currencies all lower case.  16 character maximum.
 
 **spend_type** - _string_ - (optional) Type of spend.
+
+#User Anonymized Data
+

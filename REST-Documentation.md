@@ -12,9 +12,9 @@ Calls to the API are made with a POST to the API endpoint.
 
     POST /<org>/1/track?current_time=<time>
 
-**<org>** - _string_ - Should be replaced with the organization short name.
+**\<org\>** - _string_ - Should be replaced with the organization short name.
 
-**<time>** - _string_ - ISO 8601 date and time of usage in UTC.  This is the time the request is sent.
+**\<time\>** - _string_ - ISO 8601 date and time of usage in UTC.  This is the time the request is sent.
 
 The body of the request should have the following structure:
 

@@ -7,7 +7,7 @@ All calls are made on the standard data ingestion endpoint:
 
     https://api.data-cortex.com
 
-# API Call
+# Request
 Calls to the API are made with a POST to the API endpoint.
 
     POST /<org>/1/track?current_time=<time>
@@ -28,6 +28,22 @@ The body should have the following structure:
     }
 
 The events list must have at least one item in the list.  It may have up to 100 items in the list.
+
+# Response
+The API responds with the following depending on the result.
+
+## Success
+Events have been successfully processed.
+
+     HTTP/1.1 200 OK
+     
+     OK
+
+## Auth Failure
+
+     HTTP/1.1 403 OK
+     
+     Forbidden
 
 # Common Properties
 

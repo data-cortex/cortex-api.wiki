@@ -1,4 +1,3 @@
-
 All these examples use the organization "example".
 
 ## Request

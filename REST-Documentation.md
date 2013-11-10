@@ -39,11 +39,11 @@ The events list must have at least one item in the list.  It may have up to 100 
 
 **device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 62 characters and should be limited to A-Z a-z 0-9 + / =
 
-**device_type** - _string_ - type of device. 16 character max. Ex:
+**device_type** - _string_ - type of device. 16 character max. e.g.
 
         desktop, iphone, iphone3g, iphone4, iphone5s, iphone5c, android
 
-**os** - _string_ - The OS of the device. 16 character max. Ex:
+**os** - _string_ - The OS of the device. 16 character max. e.g.
 
         ios, osx, windows
 
@@ -71,28 +71,28 @@ Includes all the standard call arguments.  In addition should have the following
 
 **type** - _string_ - "install"
 
-**event_datetime** - _string_ - ISO 8601 date and time of usage.  Should be in UTC. (ex. 2013-11-07T10:42Z)
+**event_datetime** - _string_ - ISO 8601 date and time of usage.  Should be in UTC. (e.g. 2013-11-07T10:42Z)
 
 # Usage Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "usage"
 
-**event_date** - _string_ - ISO 8601 date of usage in UTC.  (ex. 2013-11-07)
+**event_date** - _string_ - ISO 8601 date of usage in UTC.  (e.g. 2013-11-07)
 
 # Event Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "event"
 
-**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (ex. 2013-11-07T10:42Z)
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
 # Economy Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "economy"
 
-**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (ex. 2013-11-07T10:42Z)
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
 **spend_amount** - _number_ - Amount of spend.
 

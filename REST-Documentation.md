@@ -37,7 +37,7 @@ The events list must have at least one item in the list.  It may have up to 100 
 
 **user_tag** - _string_ - (optional) A unique ID for the user.  Should only be inserted if the application is able to determine a unique stable user identity.  User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique.  62 character maximum.
 
-**fb_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. See [user anonymized data](#user-anonymized-data)
+**fb_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. See [user anonymized data](wiki/REST-Documentation#user-anonymized-data)
 
 **game_center_tag** - _string_ - (optional) The iOS Game Center ID.
 

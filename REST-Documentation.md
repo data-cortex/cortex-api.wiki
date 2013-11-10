@@ -89,6 +89,8 @@ Internal server error.  Clients should treat these as soft errors. Also see [use
 ## Common Event Specific Properties
 All calls have these common properties:
 
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
+
 **kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
 
 **float1,float2,float3,float4** - _number_ - (optional) Values for the event.
@@ -98,28 +100,20 @@ Includes all the standard call arguments.  In addition should have the following
 
 **type** - _string_ - "install"
 
-**event_datetime** - _string_ - ISO 8601 date and time of usage in UTC. (e.g. 2013-11-07T10:42Z)
-
 ## Usage Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "usage"
-
-**event_date** - _string_ - ISO 8601 date of usage in UTC.  (e.g. 2013-11-07)
 
 ## Event Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "event"
 
-**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
-
 ## Economy Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "economy"
-
-**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
 **spend_amount** - _number_ - Amount of spend.
 

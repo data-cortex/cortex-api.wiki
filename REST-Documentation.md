@@ -37,11 +37,11 @@ The events list must have at least one item in the list.  It may have up to 100 
 
 **user_tag** - _string_ - (optional) A unique ID for the user.  Should only be inserted if the application is able to determine a unique stable user identity.  User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique.  62 character maximum.
 
-**fb_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. See [user anonymized data](REST-Documentation#user-anonymized-data)
+**fb_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
-**game_center_tag** - _string_ - (optional) The iOS Game Center ID.
+**game_center_tag** - _string_ - (optional) The iOS Game Center ID. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
-**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage.  Should be the same across all usage on an individual device.  Hashing the raw value before transmission is permitted but not required.  This value should not exceed 62 characters and should be limited to A-Z a-z 0-9 + / =
+**device_tag** - _string_ - A unique ID for the device.  IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
 **device_type** - _string_ - type of device. 16 character max. e.g.
 
@@ -106,3 +106,6 @@ Includes all the standard call arguments.  In addition should have the following
 
 #User Anonymized Data
 
+The API takes several elements of user identifying data: user_tag, facebook_tag, game_center_tag, device_tag.  Depending on your particular data privacy policy you may choose to hash these data points before transmitting them to Data Cortex.  
+
+This data is used to correlate usage by users on multiple devices and platforms.  The output of the hash function should be stable across all application usage and across devices and applications for your organization. Therefor, if you choose to hash this data before transmitting it, the suggested procedure is to use global static key and use an HMAC (i.e. HMAC-SHA) to hash the value before transmission.   

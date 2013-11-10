@@ -84,7 +84,7 @@ Example requests [here](REST-v1-Examples).
 
 **browser_ver** - _string_ - (optional) The browser version.  16 character max.
 
-**country** - _string_ - (optional) The 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location.
+**country** - _string_ - (optional) The 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location. If application does not pass in device location, location will be determined by geo-mapping the device's ip address.
 
 **language** - _string_ - The 2 letter ISO 639-1 language code.
 

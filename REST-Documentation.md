@@ -5,14 +5,16 @@ This API allows ingest of events into the Data Cortex analytics engine.
 # API Endpoint
 All calls are made on the standard data ingestion endpoint:
 
-    https://api.data-cortex.com/<org>/1/track
-
-`<org>` should be replaced with the organization abbreviation given to you.
+    https://api.data-cortex.com
 
 # API Call
 Calls to the API are made with a POST to the API endpoint.
 
-    POST /<org>/1/track
+    POST /<org>/1/track?current_time=<time>
+
+**<org>** - _string_ - Should be replaced with the organization short name.
+
+**<time>** - _string_ - ISO 8601 date and time of usage in UTC.  This is the time the request is sent.
 
 The body of the request should have the following structure:
 
@@ -71,7 +73,7 @@ Includes all the standard call arguments.  In addition should have the following
 
 **type** - _string_ - "install"
 
-**event_datetime** - _string_ - ISO 8601 date and time of usage.  Should be in UTC. (e.g. 2013-11-07T10:42Z)
+**event_datetime** - _string_ - ISO 8601 date and time of usage in UTC. (e.g. 2013-11-07T10:42Z)
 
 # Usage Track
 Includes all the standard call arguments.  In addition should have the following.

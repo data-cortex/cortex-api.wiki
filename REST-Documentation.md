@@ -2,12 +2,12 @@ Welcome to the Data Cortex API version 1.
 
 This API allows ingest of events into the Data Cortex analytics engine.
 
-# API Endpoint
+## API Endpoint
 All calls are made on the standard data ingestion endpoint:
 
     https://api.data-cortex.com
 
-# Request
+## Request
 Calls to the API are made with a POST to the API endpoint.
 
     POST /<org>/1/track?current_time=<time>
@@ -29,7 +29,7 @@ The body should have the following structure:
 
 The events list must have at least one item in the list.  It may have up to 100 items in the list.
 
-# Response
+## Response
 The API responds with the following depending on the result.
 
 ### Success
@@ -52,7 +52,7 @@ Internal server error.  Clients should treat these as soft errors. Also see [use
 
      HTTP/1.1 500 Internal Server Error
 
-# Common Properties
+## Common Properties
 
 **api_key** - _string_ - The api key specific to this application.  Applications can have more than 1 API key, but can not be shared between applications.
 
@@ -86,35 +86,35 @@ Internal server error.  Clients should treat these as soft errors. Also see [use
 
 **events** - _list_ - A list of events.  Each event is a dictionary containing several properties specific to that event.
 
-# Common Event Specific Properties
+## Common Event Specific Properties
 All calls have these common properties:
 
 **kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
 
 **float1,float2,float3,float4** - _number_ - (optional) Values for the event.
 
-# Installation Track
+## Installation Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "install"
 
 **event_datetime** - _string_ - ISO 8601 date and time of usage in UTC. (e.g. 2013-11-07T10:42Z)
 
-# Usage Track
+## Usage Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "usage"
 
 **event_date** - _string_ - ISO 8601 date of usage in UTC.  (e.g. 2013-11-07)
 
-# Event Track
+## Event Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "event"
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
-# Economy Track
+## Economy Track
 Includes all the standard call arguments.  In addition should have the following.
 
 **type** - _string_ - "economy"
@@ -127,10 +127,10 @@ Includes all the standard call arguments.  In addition should have the following
 
 **spend_type** - _string_ - (optional) Type of spend.
 
-# User Anonymized Data
+## User Anonymized Data
 The API takes several elements of user identifying data: user_tag, facebook_tag, game_center_tag, device_tag.  Depending on your particular data privacy policy you may choose to hash these data points before transmitting them to Data Cortex.  
 
 This data is used to correlate usage by users on multiple devices and platforms.  The output of the hash function should be stable across all application usage and across devices and applications for your organization. Therefor, if you choose to hash this data before transmitting it, the suggested procedure is to use global static key and use an HMAC (i.e. HMAC-SHA) to hash the value before transmission.   
 
-# Error Handling
+## Error Handling
 If the client encounters an error when sending to the backend service it should make sure to not resend the request immediately. At a minimum it should wait 30 seconds between attempts. Ideally the client should implement random exponential backoff.

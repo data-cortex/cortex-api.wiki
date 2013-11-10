@@ -54,7 +54,7 @@ Internal server error.  Clients should treat these as soft errors. Also see [use
 
 ## Example Requests
 
-Example requests [here](wiki/REST-v1-Examples).
+Example requests [here](REST-v1-Examples).
 
 ## Common Properties
 

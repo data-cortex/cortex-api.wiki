@@ -164,7 +164,7 @@ Does not include all the standard call arguments.  Only has the following:
 
 **experiment_name** - _string_ - Name of the experiment.  32 character maximum.
 
-**variant_name** - _string_ - Name of the variant.  32 character maximum.  Send the empty string ("") to indicate the device has stopped being enrolled in that experiment.
+**variant_name** - _string_ - Name of the variant.  32 character maximum.  Send the empty string ("") to indicate the device has stopped being enrolled in the experiment.
 
 # User Anonymized Data
 The API takes several elements of user identifying data: user_tag, facebook_tag, game_center_tag, device_tag.  Depending on your particular data privacy policy you may choose to hash these data points before transmitting them to Data Cortex.  

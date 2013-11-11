@@ -153,7 +153,7 @@ Includes all the standard call arguments.  In addition should have the following
 
 **channel** - _string_ - (optional) Type of send on the social network.
 
-**from_tag** -string_ - Social network ID of the sender of the message that was clicked. If the organization is using user anonymized data, these tags should be anonymized in the same manner.  Each string has a 62 character maximum.  Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+**from_tag** - _string_ - Social network ID of the sender of the message that was clicked. If the organization is using user anonymized data, these tags should be anonymized in the same manner.  Each string has a 62 character maximum.  Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
 ## Experiment Track
 Does not include all the standard call arguments.  Only has the following:

@@ -64,7 +64,11 @@ Example requests [here](REST-v1-Examples).
 
 **user_tag** - _string_ - (optional) A unique ID for the user.  Should only be inserted if the application is able to determine a unique stable user identity.  User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique.  62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
-**fb_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+**facebook_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+**twitter_tag** - _string_ - (optional) The twitter ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+**google_tag** - _string_ - (optional) The google ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
 **game_center_tag** - _string_ - (optional) The iOS Game Center ID. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
@@ -90,8 +94,8 @@ Example requests [here](REST-v1-Examples).
 
 **events** - _list_ - A list of events.  Each event is a dictionary containing several properties specific to that event.
 
-## Common Event Specific Properties
-All calls have these common properties:
+## Standard Event Properties
+All calls (except experiment track) have these common properties:
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
@@ -125,10 +129,47 @@ Includes all the standard call arguments.  In addition should have the following
 
 **spend_type** - _string_ - (optional) Type of spend.
 
-## User Anonymized Data
+## Message Send Track
+Includes all the standard call arguments.  In addition should have the following.
+
+**type** - _string_ - "message_send"
+
+**network** - _string_ - Social network for the message send.  Must be one of:
+
+        facebook, twitter, google
+
+**channel** - _string_ - (optional) Type of send on the social network.
+
+**to_list** - _list of string_ - List of social network id's this message was sent to. If the organization is using user anonymized data, these tags should be anonymized in the same manner.  Each string has a 62 character maximum.  Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+## Message Click Track
+Includes all the standard call arguments.  In addition should have the following.
+
+**type** - _string_ - "message_click"
+
+**network** - _string_ - Social network for the message send.  Must be one of:
+
+        facebook, twitter, google
+
+**channel** - _string_ - (optional) Type of send on the social network.
+
+**from_tag** -string_ - Social network ID of the sender of the message that was clicked. If the organization is using user anonymized data, these tags should be anonymized in the same manner.  Each string has a 62 character maximum.  Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+## Experiment Track
+Does not include all the standard call arguments.  Only has the following:
+
+**type** - _string_ - "experiment"
+
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
+
+**experiment_name** - _string_ - Name of the experiment.  32 character maximum.
+
+**variant_name** - _string_ - Name of the variant.  32 character maximum.  Send the empty string ("") to indicate the device has stopped being enrolled in that experiment.
+
+# User Anonymized Data
 The API takes several elements of user identifying data: user_tag, facebook_tag, game_center_tag, device_tag.  Depending on your particular data privacy policy you may choose to hash these data points before transmitting them to Data Cortex.  
 
 This data is used to correlate usage by users on multiple devices and platforms.  The output of the hash function should be stable across all application usage and across devices and applications for your organization. Therefor, if you choose to hash this data before transmitting it, the suggested procedure is to use global static key and use an HMAC (i.e. HMAC-SHA256) to hash the value before transmission.   
 
-## Error Handling
+# Error Handling
 If the client encounters an error when sending to the backend service it should make sure to not resend the request immediately. At a minimum it should wait 30 seconds between attempts. Ideally the client should implement random exponential backoff.

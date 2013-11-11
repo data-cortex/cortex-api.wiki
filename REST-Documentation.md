@@ -92,7 +92,7 @@ Example requests [here](REST-v1-Examples).
 
 **language** - _string_ - The 2 letter ISO 639-1 language code.
 
-**events** - _list_ - A list of events.  Each event is a dictionary containing several properties specific to that event.
+**events** - _list of objects_ - A list of events.  Each event is a dictionary containing several properties specific to that event.
 
 ## Standard Event Properties
 All calls (except experiment track) have these common properties:
@@ -140,7 +140,7 @@ Includes all the standard call arguments.  In addition should have the following
 
 **channel** - _string_ - (optional) Type of send on the social network.
 
-**to_list** - _list of string_ - List of social network id's this message was sent to. If the organization is using user anonymized data, these tags should be anonymized in the same manner.  Each string has a 62 character maximum.  Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+**to_list** - _list of strings_ - List of social network id's this message was sent to. If the organization is using user anonymized data, these tags should be anonymized in the same manner.  Each string has a 62 character maximum.  Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
 ## Message Click Track
 Includes all the standard call arguments.  In addition should have the following.

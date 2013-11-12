@@ -94,34 +94,58 @@ Example requests [here](REST-v1-Examples).
 
 **events** - _list of objects_ - A list of events. Each event is a dictionary containing several properties specific to that event.
 
-## Standard Event Properties
-All calls (except experiment track) have these common properties:
+## Event Taxonomy Properties
+All calls (except experiment track) have these taxonomy properties.  Please see your product manager for definition of what to put in each field for the particular event.
 
-**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
+**kingdom** - _string_ - (optional) Taxonomy of the event. 32 character maximum.
 
-**kingdom,phylum,class,order,family,genus,species** - _string_ - (optional) Taxonomy of the event. 32 character maximum per tag.
+**phylum** - _string_ - (optional) Taxonomy of the event. 32 character maximum.
 
-**float1,float2,float3,float4** - _number_ - (optional) Values for the event.
+**class** - _string_ - (optional) Taxonomy of the event. 32 character maximum.
+
+**order** - _string_ - (optional) Taxonomy of the event. 32 character maximum.
+
+**family** - _string_ - (optional) Taxonomy of the event. 32 character maximum.
+
+**genus** - _string_ - (optional) Taxonomy of the event. 32 character maximum.
+
+**species** - _string_ - (optional) Taxonomy of the event. 32 character maximum.
+
+**float1**  - _number_ - (optional) Value for the event.
+
+**float2** - _number_ - (optional) Value for the event.
+
+**float3** - _number_ - (optional) Value for the event.
+
+**float4** - _number_ - (optional) Value for the event.
 
 ## Installation Track
-Includes all the standard call arguments. In addition should have the following.
+Includes all the taxonomy properties. In addition should have the following.
 
 **type** - _string_ - "install"
 
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
+
 ## Usage Track
-Includes all the standard call arguments. In addition should have the following.
+Includes all the taxonomy properties. In addition should have the following.
 
 **type** - _string_ - "usage"
 
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
+
 ## Event Track
-Includes all the standard call arguments. In addition should have the following.
+Includes all the taxonomy properties. In addition should have the following.
 
 **type** - _string_ - "event"
 
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
+
 ## Economy Track
-Includes all the standard call arguments. In addition should have the following.
+Includes all the taxonomy properties. In addition should have the following.
 
 **type** - _string_ - "economy"
+
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
 **spend_amount** - _number_ - Amount of spend.
 
@@ -130,9 +154,11 @@ Includes all the standard call arguments. In addition should have the following.
 **spend_type** - _string_ - (optional) Type of spend.
 
 ## Message Send Track
-Includes all the standard call arguments. In addition should have the following. If the organization is using user anonymized data, the tags in this call should be anonymized in the same manner as other places in the api. See [user anonymized data](REST-Documentation#user-anonymized-data).
+Includes all the taxonomy properties. In addition should have the following. If the organization is using user anonymized data, the tags in this call should be anonymized in the same manner as other places in the api. See [user anonymized data](REST-Documentation#user-anonymized-data).
 
 **type** - _string_ - "message_send"
+
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
 **network** - _string_ - Social network for the message send. For known networks the following should be used:
 
@@ -145,9 +171,11 @@ Includes all the standard call arguments. In addition should have the following.
 **to_list** - _list of strings_ - List of social network id's this message was sent to.  Each string has a 62 character maximum.
 
 ## Message Click Track
-Includes all the standard call arguments. In addition should have the following. If the organization is using user anonymized data, the tags in this call should be anonymized in the same manner as other places in the api. See [user anonymized data](REST-Documentation#user-anonymized-data).
+Includes all the taxonomy properties. In addition should have the following. If the organization is using user anonymized data, the tags in this call should be anonymized in the same manner as other places in the api. See [user anonymized data](REST-Documentation#user-anonymized-data).
 
 **type** - _string_ - "message_click"
+
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
 **network** - _string_ - Social network for the message click. For known networks the following should be used:
 
@@ -160,7 +188,7 @@ Includes all the standard call arguments. In addition should have the following.
 **to_tag** - _string_ - Social network ID of the recipient of the message that was clicked. 62 character maximum. 
 
 ## Experiment Track
-Does not include all the standard call arguments.  Only has the following:
+Does not include all the taxonomy properties.  Only has the following:
 
 **type** - _string_ - "experiment"
 

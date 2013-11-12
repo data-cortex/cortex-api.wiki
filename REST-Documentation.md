@@ -21,7 +21,7 @@ The request should contain a JSON body. The client should be sure to set the the
 The body should have the following structure:
 
     {
-      /* common properties */
+      /* global properties */
       "api_key": "xxxx",
       /* ... */
       "events": [ ... ]
@@ -56,7 +56,7 @@ Internal server error. Clients should treat these as soft errors. Also see [user
 
 Example requests [here](REST-v1-Examples).
 
-## Common Properties
+## Global Properties
 
 **api_key** - _string_ - The api key specific to this application. Applications can have more than 1 API key, but can not be shared between applications.
 

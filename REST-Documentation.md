@@ -153,6 +153,25 @@ Includes all the taxonomy properties. In addition should have the following.
 
 **spend_type** - _string_ - (optional) Type of spend.
 
+## User Link Event
+This event allows you to link different social networks to the device_tag of the user. In general, it is preferable to use the Global properties and send these values each time.  If that is infeasible for your application, then you can use this explicit event.  
+
+This event does not include all the taxonomy properties.  Only has the following:
+
+**type** - _string_ - "link"
+
+**event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
+
+**user_tag** - _string_ - (optional) A unique ID for the user. Should only be inserted if the application is able to determine a unique stable user identity. User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+**facebook_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+**twitter_tag** - _string_ - (optional) The twitter ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+**google_tag** - _string_ - (optional) The google ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
+**game_center_tag** - _string_ - (optional) The iOS Game Center ID. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
+
 ## Message Send Track
 Includes all the taxonomy properties. In addition should have the following. If the organization is using user anonymized data, the tags in this call should be anonymized in the same manner as other places in the api. See [user anonymized data](REST-Documentation#user-anonymized-data).
 

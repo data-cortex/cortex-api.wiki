@@ -88,9 +88,9 @@ Example requests [here](REST-v1-Examples).
 
 **browser_ver** - _string_ - (optional) The browser version. 16 character max.
 
-**country** - _string_ - (optional) The 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location. If application does not pass in device location, location will be determined by geo-mapping the device's ip address.
+**country** - _string_ - (optional) The uppercase 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location. If application does not pass in device location, location will be determined by geo-mapping the device's ip address.
 
-**language** - _string_ - (optional) The 2 letter ISO 639-1 language code.  For browser applications it will be filled in with the value of "Accept-Language" if this property missing and the header is present.
+**language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code.  For browser applications it will be filled in with the value of "Accept-Language" if this property missing and the header is present.  This field must be sent if the "Accept-Language" header is not present in the request. 
 
 **events** - _list of objects_ - A list of events. Each event is a dictionary containing several properties specific to that event.
 

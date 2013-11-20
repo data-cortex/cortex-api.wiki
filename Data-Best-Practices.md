@@ -1,3 +1,6 @@
+### ##  app name
+App name should be single words, upto 16 characters. 
+
 ### ##  device_type
 This field should be used to capture the hardware type the user is on.
 * desktop - used for all normal computers (laptop or desktop)

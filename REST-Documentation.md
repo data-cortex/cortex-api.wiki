@@ -80,7 +80,7 @@ Example requests [here](REST-v1-Examples).
 
 **os** - _string_ - The OS of the device. 16 character max. e.g.
 
-        ios, osx, windows
+        ios, mac, windows
 
 **os_ver** - _string_ - The OS version. 16 character max.
 

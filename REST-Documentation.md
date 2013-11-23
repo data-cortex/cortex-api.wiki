@@ -42,13 +42,18 @@ Events have been successfully processed.
      
      OK
 
+### Bad Request
+Bad request.  Check with Data Cortex documentation and verify that you are sending all required fields and valid data types in those fields.
+
+     HTTP/1.1 400 Bad Request
+
 ### Auth Failure
 Bad API key.  Check with Data Cortex and verify your API key.  Productions clients should treat this as a fatal error and remove all events queued.
 
      HTTP/1.1 403 Forbidden
 
 ### All other error codes.
-Internal server error. Clients should treat these as soft errors. Also see [user anonymized data](REST-Documentation#error-handling). e.g.
+Internal server error. Clients should treat these as soft errors. Also see [error handling](REST-Documentation#error-handling).
 
      HTTP/1.1 500 Internal Server Error
 

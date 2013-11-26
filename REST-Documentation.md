@@ -16,7 +16,7 @@ Calls to the API are made with a POST to the API endpoint.
 
 **\<time\>** - _string_ - ISO 8601 date and time in UTC.  This is the time the request is sent.
 
-The request should contain a JSON body. The client should be sure to set the the Content-Type header to "application/json".
+The request should contain a JSON body. The client should be sure to set the the Content-Type header to "application/json".  The body is considered a "bundle".  Each bundle can contain multiple events.  The bundle has global properties and then a list of events.
 
 The body should have the following structure:
 
@@ -61,7 +61,8 @@ Internal server error. Clients should treat these as soft errors. Also see [erro
 
 Example requests [here](REST-v1-Examples).
 
-## Global Properties
+## Bundle Properties
+The bundle has the following global properties.
 
 **api_key** - _string_ - The api key specific to this application. Applications can have more than 1 API key, but can not be shared between applications.
 

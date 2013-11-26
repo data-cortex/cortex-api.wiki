@@ -132,7 +132,7 @@ Includes all the taxonomy properties. In addition should have the following.
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
-**online_status** - _string_ - Online status of the device when the event occurred.  The following values should be used:
+**online_status** - _string_ - (optional) Online status of the device when the event occurred.  The following values should be used:
 
         offline, online-wifi, online-cellular
 
@@ -143,7 +143,7 @@ Includes all the taxonomy properties. In addition should have the following.
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
-**online_status** - _string_ - Online status of the device when the event occurred.  The following values should be used:
+**online_status** - _string_ - (optional) Online status of the device when the event occurred.  The following values should be used:
 
         offline, online-wifi, online-cellular
 
@@ -154,7 +154,7 @@ Includes all the taxonomy properties. In addition should have the following.
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
-**online_status** - _string_ - Online status of the device when the event occurred.  The following values should be used:
+**online_status** - _string_ - (optional) Online status of the device when the event occurred.  The following values should be used:
 
         offline, online-wifi, online-cellular
 
@@ -165,7 +165,7 @@ Includes all the taxonomy properties. In addition should have the following.
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 
-**online_status** - _string_ - Online status of the device when the event occurred.  The following values should be used:
+**online_status** - _string_ - (optional) Online status of the device when the event occurred.  The following values should be used:
 
         offline, online-wifi, online-cellular
 

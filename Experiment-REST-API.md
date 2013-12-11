@@ -49,11 +49,25 @@ The request should contain a JSON body. The client should be sure to set the the
 The API responds with the following depending on the result.
 
 ### Success
-Events have been successfully processed.
+Returns the list of experiments and variants the device is enrolled in given the request parameters.
 
      HTTP/1.1 200 OK
      Content-Type: application/json
-     Date: Sun, 10 Nov 2013 04:24:17 GMT     
+     Date: Sun, 10 Nov 2013 04:24:17 GMT
+     
+     {
+      "experiments": [
+        { "experiment": "game_feature_1",
+          "variant": "blue_background"
+        },
+        { "experiment": "game_feature_2",
+          "variant": false
+        },
+        { "experiment": "game_feature_3",
+          "variant": "extra_energy"
+        }
+      ]
+     }
      
 ### Bad Request
 Bad request.  Check with Data Cortex documentation and verify that you are sending all required fields and valid data types in those fields.

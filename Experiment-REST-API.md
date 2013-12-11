@@ -46,5 +46,28 @@ The request should contain a JSON body. The client should be sure to set the the
 **gates** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.
 
 ## Response
+The API responds with the following depending on the result.
+
+### Success
+Events have been successfully processed.
+
+     HTTP/1.1 200 OK
+     Content-Type: application/json
+     Date: Sun, 10 Nov 2013 04:24:17 GMT     
+     
+### Bad Request
+Bad request.  Check with Data Cortex documentation and verify that you are sending all required fields and valid data types in those fields.
+
+     HTTP/1.1 400 Bad Request
+
+### Auth Failure
+Bad API key.  Check with Data Cortex and verify your API key.  Productions clients should treat this as a fatal error and remove all events queued.
+
+     HTTP/1.1 403 Forbidden
+
+### All other error codes.
+Internal server error. Clients should treat these as soft errors. Also see [error handling](REST-Documentation#error-handling).
+
+     HTTP/1.1 500 Internal Server Error
 
 

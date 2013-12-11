@@ -57,13 +57,16 @@ Returns the list of experiments and variants the device is enrolled in given the
      
      {
       "experiments": [
-        { "experiment": "game_feature_1",
+        { 
+          "experiment": "game_feature_1",
           "variant": "blue_background"
         },
-        { "experiment": "game_feature_2",
+        { 
+          "experiment": "game_feature_2",
           "variant": false
         },
-        { "experiment": "game_feature_3",
+        { 
+          "experiment": "game_feature_3",
           "variant": "extra_energy"
         }
       ]

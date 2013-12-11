@@ -1,0 +1,50 @@
+Welcome to the Data Cortex Experiment API.
+
+This API allows clients to request the current experiments that they should be enrolled in.
+
+## API Endpoint
+All calls are made on the standard data ingestion endpoint:
+
+    https://api-experiment.data-cortex.com
+
+## Request
+Calls to the API are made with a POST to the API endpoint.
+
+    POST /<org>/1/experiment_status
+
+**\<org\>** - _string_ - Should be replaced with the organization short name.
+
+### Request Parameters
+The request should contain a JSON body. The client should be sure to set the the Content-Type header to "application/json".  Arguments are required unless noted otherwise.
+
+**api_key** - _string_ - The api key specific to this application. Applications can have more than 1 API key, but can not be shared between applications.
+
+**app_ver** - _string_ - The version of the application. 16 character maximum.
+
+**user_tag** - _string_ - (optional) A cross device identifier for the user, e.g. Facebook ID, Twitter ID, Google ID.  If this is sent the user will be enrolled in the same experiment variants on multiple devices.
+
+**device_tag** - _string_ - A unique ID for the device. IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage. 62 character maximum.
+
+**device_type** - _string_ - type of device. 16 character max. e.g.
+
+        desktop, iphone, iphone3g, iphone4, iphone5s, iphone5c, android
+
+**os** - _string_ - The OS of the device. 16 character max. e.g.
+
+        ios, mac, windows
+
+**os_ver** - _string_ - The OS version. 16 character max.
+
+**browser** - _string_ - (optional) The browser in use. 16 character max.
+
+**browser_ver** - _string_ - (optional) The browser version. 16 character max.
+
+**country** - _string_ - (optional) The uppercase 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location. If application does not pass in device location, location will be determined by geo-mapping the device's ip address.
+
+**language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code. 
+
+**gates** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.
+
+## Response
+
+

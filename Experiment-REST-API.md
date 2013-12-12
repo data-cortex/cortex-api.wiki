@@ -46,7 +46,7 @@ The request should contain a JSON body. The client should be sure to set the the
 **gates** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.  On startup the game can make a request without a set of gates to get a list of all experiments that the user is enrolled in and their current variants.
 
 ## Response
-The API responds with the following depending on the result.  The 
+The API responds with the following depending on the result.
 
 ### Success
 Returns the list of experiments and variants the device is enrolled in given the request parameters.  The request will be gzip encoded if the client requests with Accept-Encoding: gzip.

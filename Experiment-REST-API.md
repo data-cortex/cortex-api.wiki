@@ -78,12 +78,12 @@ Bad request.  Check with Data Cortex documentation and verify that you are sendi
      HTTP/1.1 400 Bad Request
 
 ### Auth Failure
-Bad API key.  Check with Data Cortex and verify your API key.  Productions clients should treat this as a fatal error and remove all events queued.
+Bad API key.  Check with Data Cortex and verify your API key.  Productions clients should treat this as a fatal error.
 
      HTTP/1.1 403 Forbidden
 
 ### All other error codes.
-Internal server error. Clients should treat these as soft errors. Also see [error handling](REST-Documentation#error-handling).
+Internal server error. Clients should treat these as soft errors.
 
      HTTP/1.1 500 Internal Server Error
 

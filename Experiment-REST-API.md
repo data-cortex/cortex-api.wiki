@@ -8,7 +8,7 @@ All calls are made on the standard data ingestion endpoint:
     https://api-experiment.data-cortex.com
 
 ## Request
-Calls to the API are made with a POST to the API endpoint.
+Calls to the API are made with a POST to the API endpoint.  The application should make sure to request with Accept-Encoding: gzip to minimize data transferred from the response.
 
     POST /<org>/1/experiment_status
 
@@ -43,13 +43,13 @@ The request should contain a JSON body. The client should be sure to set the the
 
 **language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code. 
 
-**gates** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.
+**gates** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.  On startup the game can make a request without a set of gates to get a list of all experiments that the user is enrolled in and their current variants.
 
 ## Response
-The API responds with the following depending on the result.
+The API responds with the following depending on the result.  The 
 
 ### Success
-Returns the list of experiments and variants the device is enrolled in given the request parameters.
+Returns the list of experiments and variants the device is enrolled in given the request parameters.  The request will be gzip encoded if the client requests with Accept-Encoding: gzip.
 
      HTTP/1.1 200 OK
      Content-Type: application/json

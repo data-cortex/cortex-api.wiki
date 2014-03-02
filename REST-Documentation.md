@@ -136,10 +136,10 @@ Includes all the taxonomy properties. In addition should have the following.
 
         offline, online-wifi, online-cellular
 
-## Usage Track
+## DAU Track
 Includes all the taxonomy properties. In addition should have the following.
 
-**type** - _string_ - "usage"
+**type** - _string_ - "dau"
 
 **event_datetime** - _string_ - ISO 8601 date and time of the event in UTC. (e.g. 2013-11-07T10:42Z)
 

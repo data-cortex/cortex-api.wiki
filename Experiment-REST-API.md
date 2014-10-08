@@ -43,7 +43,7 @@ The request should contain a JSON body. The client should be sure to set the the
 
 **language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code. 
 
-**gate_list** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.  On startup the game can make a request without a set of gates to get a list of all experiments that the user is enrolled in and their current variants.
+**gate_list** - _list of strings_ - (optional) A list of experiment names the player has unlocked by crossing the gate.  On startup the game can make a request without a set of gates to get a list of all experiments that the user has previously unlocked and the variants they are currently assigned.
 
 ## Response
 The API responds with the following depending on the result.
@@ -72,6 +72,8 @@ Returns the list of experiments and variants the device is enrolled in given the
       ]
      }
      
+false indicates the user is still in Variant 0, the control group.  A string indicates the user is in the named variant.
+
 ### Bad Request
 Bad request.  Check with Data Cortex documentation and verify that you are sending all required fields and valid data types in those fields.
 

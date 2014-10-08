@@ -43,7 +43,7 @@ The request should contain a JSON body. The client should be sure to set the the
 
 **language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code. 
 
-**gate_list** - _list of strings_ - (optional) A list of experiment names the player has unlocked by crossing the gate.  On startup the game can make a request without a set of gates to get a list of all experiments that the user has previously unlocked and the variants they are currently assigned.
+**new_gate_list** - _list of strings_ - (optional) A list of new experiment names the player has unlocked by crossing the gate.  On startup the game can make a request without a set of gates to get a list of all experiments that the user has previously unlocked and the variants they are currently assigned.  If empty or missing, the call will return all previously entered experiments and their current variants.
 
 ## Response
 The API responds with the following depending on the result.

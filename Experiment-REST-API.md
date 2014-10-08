@@ -43,7 +43,7 @@ The request should contain a JSON body. The client should be sure to set the the
 
 **language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code. 
 
-**gates** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.  On startup the game can make a request without a set of gates to get a list of all experiments that the user is enrolled in and their current variants.
+**gate_list** - _list of strings_ - (optional) A list of experiment gates the application has unlocked.  On startup the game can make a request without a set of gates to get a list of all experiments that the user is enrolled in and their current variants.
 
 ## Response
 The API responds with the following depending on the result.
@@ -56,7 +56,7 @@ Returns the list of experiments and variants the device is enrolled in given the
      Date: Sun, 10 Nov 2013 04:24:17 GMT
      
      {
-      "experiments": [
+      "experiment_list": [
         { 
           "experiment": "game_feature_1",
           "variant": "blue_background"

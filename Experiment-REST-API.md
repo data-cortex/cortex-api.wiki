@@ -3,7 +3,7 @@ Welcome to the Data Cortex Experiment API.
 This API allows clients to request the current experiments that they should be enrolled in.
 
 ## API Endpoint
-All calls are made on the standard data ingestion endpoint:
+All calls are made on the experiment endpoint:
 
     https://api-experiment.data-cortex.com
 

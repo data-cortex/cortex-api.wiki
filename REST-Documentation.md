@@ -98,7 +98,7 @@ The bundle has the following global properties.
 
 **language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code.  For browser applications it will be filled in with the value of "Accept-Language" if this property missing and the header is present.  This field must be sent if the "Accept-Language" header is not present in the request. 
 
-**group_tag** - _string_ - (optional) A tag used to group related events. Please see your product manager or your event definition spec for the contents of this tag.
+**group_tag** - _string_ - (optional) A tag used to group related events. Please see your product manager or your event definition spec for the contents of this tag. 32 character maximum.
 
 **events** - _list of objects_ - A list of events. Each event is a dictionary containing several properties specific to that event.
 

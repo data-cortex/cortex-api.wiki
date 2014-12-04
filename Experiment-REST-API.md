@@ -10,7 +10,7 @@ All calls are made on the experiment endpoint:
 ## Request
 Calls to the API are made with a POST to the API endpoint.  The application should make sure to request with Accept-Encoding: gzip to minimize data transferred from the response.
 
-    GET /<org>/1/experiment_status
+    POST /<org>/1/experiment_status
 
 **\<org\>** - _string_ - Should be replaced with the organization short name.
 

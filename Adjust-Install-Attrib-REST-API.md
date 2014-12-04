@@ -19,15 +19,15 @@ The request should contain a JSON body. The client should be sure to set the the
 
 **device_tag** - _string_ - A unique ID for the device. IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage. 62 character maximum.  Should match with the value sent by install records from the client.
 
-**network_name** - _string_ - (optional) Network name for install attribution. 
+**network_name** - _string_ - (optional) Network name for install attribution. 32 character maximum.
 
-**campaign_name** - _string_ - (optional) Campaign name for install attribution. 
+**campaign_name** - _string_ - (optional) Campaign name for install attribution. 32 character maximum.
 
-**site_name** - _string_ - (optional) Site name for install attribution. 
+**site_name** - _string_ - (optional) Site name for install attribution. 32 character maximum.
 
-**adgroup_name** - _string_ - (optional) Adgroup name for install attribution. 
+**adgroup_name** - _string_ - (optional) Adgroup name for install attribution. 32 character maximum.
 
-**creative_name** - _string_ - (optional) Creative for install attribution. 
+**creative_name** - _string_ - (optional) Creative for install attribution. 32 character maximum.
 
 ## Response
 The API responds with the following depending on the result.

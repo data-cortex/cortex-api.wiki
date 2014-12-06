@@ -7,6 +7,7 @@ All calls are made on the api endpoint:
 
 ## Request
 Calls to the API are made with a POST to the API endpoint.
+*Note:* One of idfa, idfv, gps_adid, mac_md5 must be present.
 
     POST /<org>/1/adjust_track
 
@@ -17,7 +18,13 @@ The request should contain a JSON body. The client should be sure to set the the
 
 **api_key** - _string_ - The api key specific to this application. Applications can have more than 1 API key, but can not be shared between applications.
 
-**device_tag** - _string_ - A unique ID for the device. IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage. 62 character maximum.  Should match with the value sent by install records from the client.
+**idfa** - _string_ - (optional) iOS IDFA
+
+**idfv** - _string_ - (optional) iOS IDFV
+
+**gps_adid** - _string_ - (optional) Google Play Services Advertising ID.
+
+**mac_md5** - _string_ - (optional) MD5 of device MAC.
 
 **network_name** - _string_ - (optional) Network name for install attribution. 32 character maximum.
 

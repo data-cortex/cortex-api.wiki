@@ -7,6 +7,7 @@ All calls are made on the api endpoint:
 
 ## Request
 Calls to the API are made with a POST to the API endpoint.
+
 *Note:* One of idfa, idfv, gps_adid, mac_md5 must be present.
 
     POST /<org>/1/adjust_track

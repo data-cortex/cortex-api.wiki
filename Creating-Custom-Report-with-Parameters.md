@@ -1,11 +1,11 @@
 The format of the parameter is {Field Name:field_type}. 
 
 You can have spaces in the field name, but no special characters. There are 3 field types currently implemented:
-* ****app
+* app
 ** App dropdown that only lets users select from valid apps in your org
-* ****date
+* date
 ** Date picker
-* ****text
+* text
 ** Text box
 
 You have to use one of these 3 values, lowercase only. 

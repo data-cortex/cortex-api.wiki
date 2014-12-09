@@ -22,6 +22,7 @@ Note that the single quotes appear around the app, date and kingdom fields, but 
 HTML tags can be used in the description field. Best practice is to use unordered lists to provide instructions in bullet points. Also, it is a good idea to start your SQL with a comment line the repeats the title like so:
 
 -- Custom Report that does awesome thing
+
 SELECT * FROM...
 
 That way, whenever the report is run, the title appears in the SQL Query history, which enables users to find the custom report among other results.

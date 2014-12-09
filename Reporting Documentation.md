@@ -1,4 +1,4 @@
-# Creating Custom Report with Parameters
+# Custom Report with Parameters
 The format of the parameter is {Field Name:field_type}. 
 
 You can have spaces in the field name, but no special characters. There are 3 field types currently implemented:

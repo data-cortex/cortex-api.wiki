@@ -97,16 +97,16 @@ HTTP/1.1 500 Internal Server Error
 
 ## Example
 
-CURL
+#### CURL
 
 ```bash
 curl 'https://api.data-cortex.com/example/1/track?current_time=2015-02-09T22%3A54%3A32.537Z' -H 'Content-Type: application/json' --data-binary '{"api_key":"123456789","transaction_id":"adfc317adf8d6a137678513689","events":[{"timestamp":"2015-02-08T23:47:57.848Z","os":"iPhone OS","os_version":"7.1","device_type":"iPhone4,1","country":"BR","language":"pt","base_id":"54d7f5adebcdc5873c3f6268","user_id":"54d7f5acebcdc5873c3f6266","device_id":"420098b3-6a4d-4d25-a493-b3685e7de48a","sid":"54d7f5adebcdc5873c3f6296","variant":"default","idfa":"18D1CE65-40F6-498B-82A3-791443FB2ACA","context":"nue","event":"base_created"},{"timestamp":"2015-02-08T23:47:59.605Z","base_id":"53caaad5a14cf5ee52c1afbd","variant":"aaaacaaa","sid":"54d7f55f2f53998f3c7ed75f","duration":79,"reason":"background","os":"iPhone OS","os_version":"8.1.3","device_type":"iPad3,1","country":"US","language":"en","idfa":"18D1CE65-40F6-498B-82A3-791443FB2ACA","context":"session","event":"session_end"}]}' -D - --trace-ascii -
 ```
 
-Request
+#### Request
 
 ```
-POST /example/1/track?current_time=2015-02-09T22%3A54%3A32.537Z HTTP/1.1
+POST /example/1/tapzen_bulk_track HTTP/1.1
 User-Agent: curl/7.37.1
 Host: api.data-cortex.com
 Accept: */*
@@ -115,3 +115,24 @@ Content-Length: 826
 
 {"api_key":"123456789","transaction_id":"adfc317adf8d6a137678513689","events":[{"timestamp":"2015-02-08T23:47:57.848Z","os":"iPhone OS","os_version":"7.1","device_type":"iPhone4,1","country":"BR","language":"pt","base_id":"54d7f5adebcdc5873c3f6268","user_id":"54d7f5acebcdc5873c3f6266","device_id":"420098b3-6a4d-4d25-a493-b3685e7de48a","sid":"54d7f5adebcdc5873c3f6296","variant":"default","idfa":"18D1CE65-40F6-498B-82A3-791443FB2ACA","context":"nue","event":"base_created"},{"timestamp":"2015-02-08T23:47:59.605Z","base_id":"53caaad5a14cf5ee52c1afbd","variant":"aaaacaaa","sid":"54d7f55f2f53998f3c7ed75f","duration":79,"reason":"background","os":"iPhone OS","os_version":"8.1.3","device_type":"iPad3,1","country":"US","language":"en","idfa":"18D1CE65-40F6-498B-82A3-791443FB2ACA","context":"session","event":"session_end"}]}
 ```
+
+#### Response
+
+```
+HTTP/1.1 200 OK
+Access-Control-Allow-Headers: Content-Type
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Origin: *
+Access-Control-Max-Age: 3600
+Cache-Control: no-cache, no-store, must-revalidate
+Content-Type: text/plain; charset=utf-8
+Date: Mon, 09 Feb 2015 23:45:15 GMT
+Server: nginx/1.4.6 (Ubuntu)
+Vary: X-HTTP-Method-Override
+X-Powered-By: Express
+Content-Length: 2
+Connection: keep-alive
+
+OK
+```
+

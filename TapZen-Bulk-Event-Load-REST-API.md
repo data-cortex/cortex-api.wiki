@@ -28,6 +28,16 @@ Events schema roughly falls along the following schema.  One of idfa, gps_adid, 
 
 **timestamp** - _string_ - ISO8601 string of the event timestamp (e.g. 2015-02-08T23:58:19.547Z)
 
+**app_ver** - _string_ - App version
+
+**server_ver** - _string_ - Server version
+
+**online_status** - _string_ - Online status of the device when the event occurred.  The following values should be used:
+
+```
+offline, online-wifi, online-cellular
+```
+
 **base_id** - _string_ - Base ID for user, used as user_tag.
 
 **idfa** - _string_ - (optional) IDFA for user
@@ -41,6 +51,10 @@ Events schema roughly falls along the following schema.  One of idfa, gps_adid, 
 **os_ver** - _string_ - OS version
 
 **device_type** - _string_ - Device type for user
+
+**device_family** - _string_ - Device family
+
+**marketplace** - _string_ - Marketplace for this user
 
 **country** - _string_ - The uppercase 2 letter ISO 3166-1 alpha-2 country.
 

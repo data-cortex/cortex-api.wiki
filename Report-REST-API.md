@@ -8,7 +8,7 @@ All calls are made on the standard data ingestion endpoint:
     https://report.data-cortex.com
 
 ## Login
-Retrieve a session_key for future communication with the API.  Will generate an email to the specified address to authenticate the user.  The email will contain a verification URL that should be clicked to enable the session_key for access to the API.
+Retrieve a session_key for future communication with the API.  Will generate an email to the specified address to authenticate the user.  The email will contain a verification URL that should be clicked to enable the session_key for access to the API.  You will need to record and enter the manual_code on that web page as well.
 
     POST /api/1/login
 
@@ -20,17 +20,16 @@ Retrieve a session_key for future communication with the API.  Will generate an 
 
     200 OK
 
-Body Content-Type "application/json"
+##### Body 
+Content-Type "application/json"
 
 **result** - _string_ - "new_browser" - Indicates a new authentication
 
 **session_key** - _string_ - Session key for this login.  Should be sent in a cookie or body of subsquent API calls.
 
-**manual_code** - _string_ - Manual code for verification process
+**manual_code** - _string_ - Manual code for the verification process.
 
-**org_id** - _string_ - Org
-
-Cookies
+##### Cookies
 
 **session_key** - _string_ - A secret key that should be stored and used in subsequent API calls.
 
@@ -74,6 +73,7 @@ None
 
 - **name** - _string_ - Organization name
 
+<!-- -->
     403 Forbidden
 
 Not logged in
@@ -99,6 +99,7 @@ List all application for this organization.
 
 - **api_key_list** - _list of string_ - List of API keys for this application
 
+<!-- -->
     403 Forbidden
 
 Not allowed to list that organizations applications.

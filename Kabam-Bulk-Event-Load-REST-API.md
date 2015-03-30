@@ -1,4 +1,4 @@
-Welcome to the Data Cortex TapZen Bulk Ingest API.
+Welcome to the Data Cortex Kabam Bulk Ingest API.
 
 ## API Endpoint
 All calls are made on the api endpoint:
@@ -10,7 +10,7 @@ https://api.data-cortex.com
 Calls to the API are made with a POST to the API endpoint.
 
 ```
-POST /<org>/1/tapzen_bulk_track
+POST /<org>/1/kabam_bulk_track
 ```
 **\<org\>** - _string_ - Should be replaced with the organization short name.
 
@@ -114,13 +114,13 @@ HTTP/1.1 500 Internal Server Error
 #### CURL
 
 ```bash
-curl 'https://api.data-cortex.com/example/1/tapzen_bulk_track' -H 'Content-Type: application/json' --data-binary '{"api_key":"123456789","transaction_id":"adfc317adf8d6a137678513689","events":[{"timestamp":"2015-02-08T23:47:57.848Z","os":"iPhone OS","os_version":"7.1","device_type":"iPhone4,1","country":"BR","language":"pt","base_id":"54d7f5adebcdc58XXXXXXX","user_id":"54d7f5aceXXXXXX","device_id":"420098b3-6a4d-4d25-a493-XXXXXXXXXX","sid":"54d7f5adebcdcXXXXXXX","variant":"default","idfa":"18D1CE65-40F6-498B-82A3-XXXXXXXXXX","context":"nue","event":"base_created"},{"timestamp":"2015-02-08T23:47:59.605Z","base_id":"53caaad5a14cfXXXXXXX","variant":"aaaacaaa","sid":"54d7f55f2f53XXXXXX","duration":79,"reason":"background","os":"iPhone OS","os_version":"8.1.3","device_type":"iPad3,1","country":"US","language":"en","idfa":"18D1CE65-40F6-498B-82A3-XXXXXXXXXX","context":"session","event":"session_end"}]}' -D - --trace-ascii -
+curl 'https://api.data-cortex.com/example/1/kabam_bulk_track' -H 'Content-Type: application/json' --data-binary '{"api_key":"123456789","transaction_id":"adfc317adf8d6a137678513689","events":[{"timestamp":"2015-02-08T23:47:57.848Z","os":"iPhone OS","os_version":"7.1","device_type":"iPhone4,1","country":"BR","language":"pt","base_id":"54d7f5adebcdc58XXXXXXX","user_id":"54d7f5aceXXXXXX","device_id":"420098b3-6a4d-4d25-a493-XXXXXXXXXX","sid":"54d7f5adebcdcXXXXXXX","variant":"default","idfa":"18D1CE65-40F6-498B-82A3-XXXXXXXXXX","context":"nue","event":"base_created"},{"timestamp":"2015-02-08T23:47:59.605Z","base_id":"53caaad5a14cfXXXXXXX","variant":"aaaacaaa","sid":"54d7f55f2f53XXXXXX","duration":79,"reason":"background","os":"iPhone OS","os_version":"8.1.3","device_type":"iPad3,1","country":"US","language":"en","idfa":"18D1CE65-40F6-498B-82A3-XXXXXXXXXX","context":"session","event":"session_end"}]}' -D - --trace-ascii -
 ```
 
 #### Request
 
 ```
-POST /example/1/tapzen_bulk_track HTTP/1.1
+POST /example/1/kabam_bulk_track HTTP/1.1
 User-Agent: curl/7.37.1
 Host: api.data-cortex.com
 Accept: */*

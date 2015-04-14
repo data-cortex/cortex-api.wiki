@@ -70,7 +70,7 @@ The bundle has the following global properties.
 
 **user_tag** - _string_ - (optional) A unique ID for the user. Should only be inserted if the application is able to determine a unique stable user identity. User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
-For this and all other optional tags (facebook_tag, twitter_tag, etc.) no placeholder values should be sent. If the value is not available, it must be omitted, otherwise all users associated with the placeholder value will be mapped to the same user_id.
+For this and all other optional tags (facebook_tag, twitter_tag, etc.): If the value is not available, it must be omitted, otherwise all users associated with the placeholder value will be mapped to the same user_id.
 
 **facebook_tag** - _string_ - (optional) The facebook ID of the user. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
@@ -82,7 +82,7 @@ For this and all other optional tags (facebook_tag, twitter_tag, etc.) no placeh
 
 **device_tag** - _string_ - A unique ID for the device. IDFA for iOS, MAC Address for Android, a randomly generated value for the browser stored in a cookie or localStorage. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
-No placeholder device_tag should be sent. If no device_tag is available (for example, on Amazon Kindle devices), the the client should create unique tag to use as the device_tag. The generated device_tag should be stored for future use, so a stable device_tag can be sent with all requests originating from that device.
+If no device_tag is available (for example, on Amazon Kindle devices), the the client should create unique tag to use as the device_tag. The generated device_tag should be stored for future use, so a stable device_tag can be sent with all requests originating from that device.
 
 **device_type** - _string_ - type of device. 16 character max. e.g.
 

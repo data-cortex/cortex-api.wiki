@@ -102,6 +102,20 @@ This transaction has already been recorded. This indicated you previously sent t
 HTTP/1.1 409 Conflict
 ```
 
+### Request Entity Too Large
+This request exceeded the maximum size.  Current maximum is set at 50MB.
+
+```
+HTTP/1.1 413 Request Entity Too Large
+```
+
+### Rate Limit Reached
+Too many simulations requests for this organization. This should be treated as a back-off to reduce concurrency.
+
+```
+HTTP/1.1 429 Rate Limit Reached
+```
+
 ### All other error codes.
 Internal server error. Clients should treat these as soft errors and retry.
 

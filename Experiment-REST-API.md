@@ -8,14 +8,18 @@ All calls are made on the experiment endpoint:
     https://api-experiment.data-cortex.com
 
 ## Request
-Calls to the API are made with a POST to the API endpoint.  The application should make sure to request with Accept-Encoding: gzip to minimize data transferred from the response.
+Calls to the API are made with a POST to the API endpoint.  The application should 
+make sure to request with Accept-Encoding: gzip to minimize data transferred 
+from the response.
 
     POST /<org>/1/experiment_status
 
 **\<org\>** - _string_ - Should be replaced with the organization short name.
 
 ### Request Parameters
-The request should contain a JSON body. The client should be sure to set the the Content-Type header to "application/json".  Arguments are required unless noted otherwise.
+The request should contain a JSON body. The client should be sure to set the 
+the Content-Type header to "application/json".  Arguments are required 
+unless noted otherwise.
 
 **api_key** - _string_ - The api key specific to this application. Applications can have more than 1 API key, but can not be shared between applications.
 
@@ -49,7 +53,9 @@ The request should contain a JSON body. The client should be sure to set the the
 The API responds with the following depending on the result.
 
 ### Success
-Returns the list of experiments and variants the device is enrolled in given the request parameters.  The request will be gzip encoded if the client requests with Accept-Encoding: gzip.
+Returns the list of experiments and variants the device is enrolled in 
+given the request parameters.  The request will be gzip encoded if 
+the client requests with Accept-Encoding: gzip.
 
      HTTP/1.1 200 OK
      Content-Type: application/json
@@ -72,7 +78,8 @@ Returns the list of experiments and variants the device is enrolled in given the
       ]
      }
      
-false indicates the user is still in Variant 0, the control group.  A string indicates the user is in the named variant.
+false indicates the user is still in Variant 0, the control group.  A string 
+indicates the user is in the named variant.
 
 ### Bad Request
 Bad request.  Check with Data Cortex documentation and verify that you are sending all required fields and valid data types in those fields.

@@ -1,8 +1,14 @@
 Welcome to the Data Cortex API documentation.
 
-This documentation covers the data ingestion API for the Data Cortex analytics system.  There is a REST api as well as a simple reference implementation in Javascript suitable for web based projects.
+This documentation covers the REST API for the Data Cortex analytics system.  
+This documentation covers both the event invest documentation a well as the 
+reporting API that can be used to programatically query the analytics backend.
  
-[REST Documentation](wiki/REST-Documentation)
+[Event Ingest API](wiki/Event-Ingest-API)
+
+[Report REST API](wiki/Report-REST-API)
 
 [Reporting Documentation](wiki/Reporting-Documentation)
+
+[Experiment REST API](wiki/Experiment-REST-API)
 

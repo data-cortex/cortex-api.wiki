@@ -62,6 +62,7 @@ store.  NULL if query was successful.
 - **value_arrays** - _list of list of values_ - List of lists of the results.  
 Elements are either strings or numbers.
 
+<!--  -->
     403 Forbidden
 
 Not logged in.  Ensure you include a valid session_key cookie to the API call.

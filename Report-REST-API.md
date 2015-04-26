@@ -9,9 +9,9 @@ All calls are made on the standard report endpoint:
 
 ## API Services
 
-[Report Authentication API](wiki/Report-Auth-API)
+[Report Authentication API](Report-Auth-API)
 
-[Report Application Management API](wiki/Report-App-Management-API)
+[Report Application Management API](Report-App-Management-API)
 
-[Report Query API](wiki/Report-Query-API)
+[Report Query API](Report-Query-API)
 

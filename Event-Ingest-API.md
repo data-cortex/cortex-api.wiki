@@ -98,7 +98,9 @@ If no device_tag is available (for example, on Amazon Kindle devices), the the c
 
 **browser_ver** - _string_ - (optional) The browser version. 16 character max.
 
-**country** - _string_ - (optional) The uppercase 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location. If application does not pass in device location, location will be determined by geo-mapping the device's ip address.
+**country** - _string_ - (optional) The uppercase 2 letter ISO 3166-1 alpha-2 country code of the device location.  Should not be included if the application can not determine the device location. If application does not pass in device location, location will be determined by geo-mapping the the geo_ip_address (if present) or the requestor IP address.
+
+**geo_ip_address** - _string_ - (optional) The IP address to use to use for geo-mapping if country is not present.  Only used if country is not present.
 
 **language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code.  For browser applications it will be filled in with the value of "Accept-Language" if this property missing and the header is present.  This field must be sent if the "Accept-Language" header is not present in the request. 
 

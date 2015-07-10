@@ -68,6 +68,10 @@ The bundle has the following global properties.
 
 **app_ver** - _string_ - The version of the application. 16 character maximum.
 
+**server_ver** - _string_ - (optional) The version of the server. 16 character maximum.
+
+**config_ver** - _string_ - (optional) The version of the configuration. 16 character maximum.
+
 **user_tag** - _string_ - (optional) A unique ID for the user. Should only be inserted if the application is able to determine a unique stable user identity. User tags should be unique per user across the organization.  If they are not unique for a particular organization, they should be prefixed per application to make them unique. 62 character maximum. Also see [user anonymized data](REST-Documentation#user-anonymized-data).
 
 For this and all other optional tags (facebook_tag, twitter_tag, etc.): If the value is not available, it must be omitted, otherwise all users associated with the placeholder value will be mapped to the same user_id.

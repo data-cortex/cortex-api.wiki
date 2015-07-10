@@ -53,7 +53,7 @@ Bad API key.  Check with Data Cortex and verify your API key.  Productions clien
      HTTP/1.1 403 Forbidden
 
 ### All other error codes.
-Internal server error. Clients should treat these as soft errors. Also see [error handling](REST-Documentation#error-handling).
+Internal server error. Clients should treat these as soft errors and resend the request.
 
      HTTP/1.1 500 Internal Server Error
 

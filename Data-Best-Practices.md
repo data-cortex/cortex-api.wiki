@@ -1,5 +1,11 @@
-### app name
-App name should be single words, up to 16 characters. 
+### app
+App contains the app name, which should be single words, up to 16 characters. 
+
+### app_ver
+This field should contain a string to capture the version of the client software (i.e., the iOS app, Android app, PC client), for example: 0.1, 1.2.0, 3.0.2a
+
+### server_ver
+For app functioning as a client-server pair, this field should contain a string to capture the version of the server software. The values should be a string up
 
 ### device_type
 This field should be used to capture the hardware type the user is on.

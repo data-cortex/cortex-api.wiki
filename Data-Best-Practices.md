@@ -1,5 +1,3 @@
-[What Goes Where?](wiki/What-Goes-Where)
-
 ### app name
 App name should be single words, up to 16 characters. 
 

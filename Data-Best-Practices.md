@@ -84,7 +84,10 @@ The seven taxonomy fields are used to capture details about what action the user
 * Increasing detail
 * 
 * Avoid numeric results
- * Numeric results should be stored in the one of the 4 float fields provided. For example:
-   * session duration, points scored, currency balance, damage done, price of an offer displayed
+ * Numeric results should be stored in the one of the 4 float fields or the spend_amount field. For example:
+   * session duration, points scored, currency balance, damage done, price paid
  * However, numeric names used to describe an event should be stored in the taxonomy fields. For example: 
-   * 
+   * step_01, level_05, discount_15, discount_20 (when tracking an offer shown)
+ * When unsure if a numeric value is a result or name, consider if aggregate metrics derived from the number would be meaningful. Would it make sense to determine the mean or median of the value? If so, then the value is likely a numeric result. If not, then it's likely a numeric name.
+
+

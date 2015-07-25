@@ -1,3 +1,5 @@
+# Fields in All Tables
+
 ### app
 App contains the app name, which should be single words, up to 16 characters. 
 
@@ -110,12 +112,14 @@ These 4 fields are used to capture numeric results related to the event, for exa
 
 # Table-Specific Fields
 
-## economy
+## economy table
 
 ### spend_currency
+This field is used to track the name of the currency being spent or gained. 
 
 ### spend_type
 
+
 ### spend_amount
 
-## message_send & message_click
+## message_send & message_click tables

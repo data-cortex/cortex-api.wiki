@@ -85,6 +85,6 @@ The seven taxonomy fields are used to capture details about what action the user
 * 
 * Avoid numeric results
  * Numeric results should be stored in the one of the 4 float fields provided. For example:
-  * session duration, points scored, currency balance, damage done, price of an offer displayed
+   * session duration, points scored, currency balance, damage done, price of an offer displayed
  * However, numeric names used to describe an event should be stored in the taxonomy fields. For example: 
-  * 
+   * 

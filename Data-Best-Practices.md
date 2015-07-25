@@ -63,3 +63,28 @@ This field is used to capture the 2-character country code representing the user
 The preferred method is to send the country code captured from the client device with each bundle. For apps where that information is not available, Data Cortex supports IP-based geolocation (this optional feature must be turned on as part of your organization's configuration). IP-based geolocation is not as accurate as information gathered directly from client devices. 
 
 ### language
+This field is used to capture the language code from client system. Example values:
+* en-US, en-GB, es-ES, es-MX
+
+### online_status
+This field is used to capture the user's network connection status at the time the event was generated. This field should only be populated with the following values:
+* online-wifi, online-cell, online-wired,  online, offline
+
+The generic "online" should only be used when the specific nature of the user's connection cannot be determined.
+
+### group_tag
+This field is used to identify fields that are created in the same context. 
+
+By default, most applications create a session ID and store it here to enable easy analysis of actions taking place in the same session. 
+
+Depending on the exact nature of the app, other contexts may be preferred. For example, group_tag may be used to track multiple rows of data generated from the same round of play or from the same social interaction.
+
+### kingdom - species taxonomy fields
+The seven taxonomy fields are used to capture details about what action the user took to generate the event. The values stored in these fields should follow several principles to maximize query performance, slicer support, and ease of analysis:
+* Increasing detail
+* 
+* Avoid numeric results
+** Numeric results should be stored in the one of the 4 float fields provided. For example:
+*** session duration, points scored, currency balance, damage done, price of an offer displayed
+** However, numeric names used to describe an event should be stored in the taxonomy fields. For example: 
+*** 

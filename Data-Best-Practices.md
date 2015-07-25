@@ -82,11 +82,15 @@ Depending on the exact nature of the app, other contexts may be preferred. For e
 ### kingdom - species taxonomy fields
 The seven taxonomy fields are used to capture details about what action the user took to generate the event. The values stored in these fields should follow several principles to maximize query performance, slicer support, and ease of analysis:
 * Increasing detail
-* 
+ * Values stored in the taxonomy fields all describe the same event, but at increasing levels of detail.
+ * As such, the kingdom level should establish the context of the event, for example: session, combat, page_view, inventory
+ * phylum should then provide more detail. For kingdom=session, phylum values might be session_start and session_end. For kingdom=page_view, phylum={page_name}
+ * class then provides yet more detail. For kingdom=session, phylum=session_start, class values might be cold_start or from_background
 * Avoid numeric results
  * Numeric results should be stored in the one of the 4 float fields or the spend_amount field. For example:
    * session duration, points scored, currency balance, damage done, price paid
- * However, numeric names used to describe an event should be stored in the taxonomy fields. For example: 
+* But Do Include Numeric Names
+ * Numeric names used to describe an event should be stored in the taxonomy fields. For example: 
    * step_01, level_05, discount_15, discount_20 (when tracking an offer shown)
  * When unsure if a numeric value is a result or name, consider if aggregate metrics derived from the number would be meaningful. Would it make sense to determine the mean or median of the value? If so, then the value is likely a numeric result. If not, then it's likely a numeric name.
 

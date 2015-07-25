@@ -86,6 +86,9 @@ The seven taxonomy fields are used to capture details about what action the user
  * As such, the kingdom level should establish the context of the event, for example: session, combat, page_view, inventory
  * phylum should then provide more detail. For kingdom=session, phylum values might be session_start and session_end. For kingdom=page_view, phylum={page_name}
  * class then provides yet more detail. For kingdom=session, phylum=session_start, class values might be cold_start or from_background
+* Eliminate "wasted" characters
+ * If all values in a field start with "character_", then that part of the field is not conveying any information and can be eliminated without an loss in analysis capability
+ * By removing these characters, the data size will be smaller. This may not have an appreciable impact at the time the data logging is being implemented, but when the database contains millions or billions of records, the query performance improvements will be significant.
 * Avoid numeric results
  * Numeric results should be stored in the one of the 4 float fields or the spend_amount field. For example:
    * session duration, points scored, currency balance, damage done, price paid
@@ -93,5 +96,26 @@ The seven taxonomy fields are used to capture details about what action the user
  * Numeric names used to describe an event should be stored in the taxonomy fields. For example: 
    * step_01, level_05, discount_15, discount_20 (when tracking an offer shown)
  * When unsure if a numeric value is a result or name, consider if aggregate metrics derived from the number would be meaningful. Would it make sense to determine the mean or median of the value? If so, then the value is likely a numeric result. If not, then it's likely a numeric name.
+* Use readable names
+ * Especially with numeric names, it's important to include a descriptive prefix or suffix. 
+ * Instead of capturing the user's level as 1, 2, 3, 4, it's better to store level_01, level_02, level_03. 
+ * An analyst may still need context to know what "level" is being referenced, but it's much easier to understand than just "3". 
+* Zero-Padding
+ * When using numeric names, the numbers are stored as strings and will be sorted as such. 
+ * To avoid having results return as 1,11,12,13,2,20,21,3, add leading zeros: 01,02,03, etc. Use as many 0's as needed to cause all possible values to sort properly
 
+### float1, float2, float3, float4
+These 4 fields are used to capture numeric results related to the event, for example:
+   * session duration, points scored, currency balance, damage done, price paid
 
+# Table-Specific Fields
+
+## economy
+
+### spend_currency
+
+### spend_type
+
+### spend_amount
+
+## message_send & message_click

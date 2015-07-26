@@ -58,8 +58,7 @@ This field is used to capture the distribution channel that originated the insta
 * itunes, google, samsung, steam
 
 ### country
-This field is used to capture the 2-character country code representing the user's location. For Example:
-* US, UK, CA, BR
+This field is used to capture the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code representing the user's location. All valid entries should be 2 letters and upper case. A list of valid country codes can be found [here.](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 * ZZ -- default value when no country code found
 
 The preferred method is to send the country code captured from the client device with each bundle. For apps where that information is not available, Data Cortex supports IP-based geolocation (this optional feature must be turned on as part of your organization's configuration). IP-based geolocation is not as accurate as information gathered directly from client devices. 

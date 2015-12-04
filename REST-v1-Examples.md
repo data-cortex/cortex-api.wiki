@@ -1,6 +1,6 @@
 
 
-# Example Install Record
+## Example Install Record
 
 Request
 
@@ -29,7 +29,7 @@ Connection: keep-alive
 OK
 ```
 
-# Example DAU Record
+## Example DAU Record
 
 Request
 
@@ -58,7 +58,7 @@ Connection: keep-alive
 OK
 ```
 
-# Example Event Record
+## Example Event Record
 
 Request
 

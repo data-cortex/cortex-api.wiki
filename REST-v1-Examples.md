@@ -41,19 +41,6 @@ Response
 
 ```
 HTTP/1.1 200 OK
-Access-Control-Allow-Headers: Content-Type
-Access-Control-Allow-Methods: *
-Access-Control-Allow-Origin: *
-Access-Control-Max-Age: 3600
-Cache-Control: no-cache, no-store, must-revalidate
-Content-Type: text/plain; charset=utf-8
-Date: Fri, 04 Dec 2015 17:55:37 GMT
-ETag: W/"2-d736d92d"
-Server: nginx/1.4.6 (Ubuntu)
-Vary: X-HTTP-Method-Override
-X-Powered-By: Express
-Content-Length: 2
-Connection: keep-alive
 
 OK
 ```
@@ -70,19 +57,6 @@ Response
 
 ```
 HTTP/1.1 200 OK
-Access-Control-Allow-Headers: Content-Type
-Access-Control-Allow-Methods: *
-Access-Control-Allow-Origin: *
-Access-Control-Max-Age: 3600
-Cache-Control: no-cache, no-store, must-revalidate
-Content-Type: text/plain; charset=utf-8
-Date: Fri, 04 Dec 2015 17:55:37 GMT
-ETag: W/"2-d736d92d"
-Server: nginx/1.4.6 (Ubuntu)
-Vary: X-HTTP-Method-Override
-X-Powered-By: Express
-Content-Length: 2
-Connection: keep-alive
 
 OK
 ```

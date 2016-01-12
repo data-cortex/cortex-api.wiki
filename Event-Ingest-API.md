@@ -38,8 +38,8 @@ Events have been successfully processed.
      HTTP/1.1 200 OK
      Content-Type: text/plain
      Content-Length: 2
-     Date: Sun, 10 Nov 2013 04:24:17 GMT     
-     
+     Date: Sun, 10 Nov 2013 04:24:17 GMT
+
      OK
 
 ### Bad Request
@@ -106,7 +106,7 @@ If no device_tag is available (for example, on Amazon Kindle devices), the the c
 
 **geo_ip_address** - _string_ - (optional) The IP address to use to use for geo-mapping if country is not present.  Only used if country is not present.
 
-**language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code.  For browser applications it will be filled in with the value of "Accept-Language" if this property missing and the header is present.  This field must be sent if the "Accept-Language" header is not present in the request. 
+**language** - _string_ - (optional) The lowercase 2 letter ISO 639-1 language code.  For browser applications it will be filled in with the value of "Accept-Language" if this property missing and the header is present.  This field must be sent if the "Accept-Language" header is not present in the request.
 
 **group_tag** - _string_ - (optional) A tag used to group related events. Please see your product manager or your event definition spec for the contents of this tag. 32 character maximum.
 
@@ -136,6 +136,12 @@ All calls (except experiment track) have these taxonomy properties.  Please see 
 **float3** - _number_ - (optional) Value for the event.
 
 **float4** - _number_ - (optional) Value for the event.
+
+## Event Index
+All event types (except for experiment track) support the event index property.
+This property is useful for reconsiling data integrity from client to server.
+
+**event_index**  - _number_ - (optional) Event index.  Must be an integer, can not be fractional.
 
 ## Installation Track
 Includes all the taxonomy properties. In addition should have the following.
@@ -188,7 +194,7 @@ Includes all the taxonomy properties. In addition should have the following.
 **spend_type** - _string_ - (optional) Type of spend.
 
 ## User Link Event
-This event allows you to link different social networks to the device_tag of the user. In general, it is preferable to use the Global properties and send these values each time.  If that is infeasible for your application, then you can use this explicit event.  
+This event allows you to link different social networks to the device_tag of the user. In general, it is preferable to use the Global properties and send these values each time.  If that is infeasible for your application, then you can use this explicit event.
 
 This event does not include all the taxonomy properties.  Only has the following:
 
@@ -236,9 +242,9 @@ Includes all the taxonomy properties. In addition should have the following. If 
 
 **channel** - _string_ - (optional) Type of message on the social network.
 
-**from_tag** - _string_ - Social network ID of the sender of the message that was clicked. 62 character maximum. 
+**from_tag** - _string_ - Social network ID of the sender of the message that was clicked. 62 character maximum.
 
-**to_tag** - _string_ - Social network ID of the recipient of the message that was clicked. 62 character maximum. 
+**to_tag** - _string_ - Social network ID of the recipient of the message that was clicked. 62 character maximum.
 
 ## Experiment Track
 Does not include all the taxonomy properties.  Only has the following:
@@ -252,9 +258,9 @@ Does not include all the taxonomy properties.  Only has the following:
 **variant_name** - _string_ - Name of the variant.  32 character maximum.  Send the empty string ("") to indicate the device has stopped being enrolled in the experiment.
 
 # User Anonymized Data
-The API takes several elements of user identifying data: user_tag, facebook_tag, game_center_tag, device_tag.  Depending on your particular data privacy policy you may choose to hash these data points before transmitting them to Data Cortex.  
+The API takes several elements of user identifying data: user_tag, facebook_tag, game_center_tag, device_tag.  Depending on your particular data privacy policy you may choose to hash these data points before transmitting them to Data Cortex.
 
-This data is used to correlate usage by users on multiple devices and platforms.  The output of the hash function should be stable across all application usage and across devices and applications for your organization. Therefor, if you choose to hash this data before transmitting it, the suggested procedure is to use global static key and use an HMAC (e.g. HMAC-SHA256) to hash the value before transmission.   
+This data is used to correlate usage by users on multiple devices and platforms.  The output of the hash function should be stable across all application usage and across devices and applications for your organization. Therefor, if you choose to hash this data before transmitting it, the suggested procedure is to use global static key and use an HMAC (e.g. HMAC-SHA256) to hash the value before transmission.
 
 # Error Handling
 If the client encounters an error when sending to the backend service it should make sure to not resend the request immediately. At a minimum it should wait 30 seconds between attempts. Ideally the client should implement random exponential backoff.

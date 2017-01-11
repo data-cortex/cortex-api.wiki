@@ -31,7 +31,7 @@ All other devices should be represented by values captured from the system:
 
 ### device_family
 This field is used to capture device information at a generalized level:
-* iPad, iPhone, Android Tablet, Android Phone, etc.
+* ipad, iphone, android_tablet, android, desktop, etc.
 
 No standard set of device_family values is specified. Rather, this field is dedicated to groupings determined by the app developer. The exact nature of the grouping is to be defined in the client logic and sent as part of the event bundle.
 

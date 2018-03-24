@@ -11,3 +11,5 @@ reporting API that can be used to programatically query the analytics backend.
 [Reporting Documentation](wiki/Reporting-Documentation)
 
 [Experiment REST API](wiki/Experiment-REST-API)
+
+[App Log API](wiki/App-Log-API)

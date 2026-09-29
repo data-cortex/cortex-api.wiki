@@ -1,5 +1,3 @@
-
-
 ## Example Install Record
 
 Request

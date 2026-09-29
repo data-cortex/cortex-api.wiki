@@ -1,21 +1,26 @@
 Welcome to the Data Cortex Kabam Bulk Ingest API.
 
 ## API Endpoint
+
 All calls are made on the api endpoint:
 
 ```
 https://api.data-cortex.com
 ```
+
 ## Request
+
 Calls to the API are made with a POST to the API endpoint.
 
 ```
 POST /<org>/1/kabam_bulk_track
 ```
+
 **\<org\>** - _string_ - Should be replaced with the organization short name.
 
 ### Request Parameters
-The request should contain a JSON body. The client should be sure to set the the Content-Type header to "application/json".  Arguments are required unless noted otherwise.
+
+The request should contain a JSON body. The client should be sure to set the the Content-Type header to "application/json". Arguments are required unless noted otherwise.
 
 **api_key** - _string_ - The api key specific to this application. Applications can have more than 1 API key, but can not be shared between applications.
 
@@ -24,7 +29,8 @@ The request should contain a JSON body. The client should be sure to set the the
 **events** - _list of object_ - A list of events to import for this application.
 
 ## Event Contents
-Events schema roughly falls along the following schema.  One of idfa, gps_adid, or mac_md5 should be included on each event to indicate the device of the user.  Optional elements should not be included in the JSON.
+
+Events schema roughly falls along the following schema. One of idfa, gps_adid, or mac_md5 should be included on each event to indicate the device of the user. Optional elements should not be included in the JSON.
 
 **timestamp** - _string_ - ISO8601 string of the event timestamp (e.g. 2015-02-08T23:58:19.547Z)
 
@@ -32,7 +38,7 @@ Events schema roughly falls along the following schema.  One of idfa, gps_adid, 
 
 **server_ver** - _string_ - Server version
 
-**online_status** - _string_ - Online status of the device when the event occurred.  The following values should be used:
+**online_status** - _string_ - Online status of the device when the event occurred. The following values should be used:
 
 ```
 offline, online-wifi, online-cellular
@@ -65,9 +71,11 @@ offline, online-wifi, online-cellular
 Additional properties should be included based on the event type.
 
 ## Response
+
 The API responds with the following depending on the result.
 
 ### Success
+
 The events have been received.
 
 ```
@@ -82,34 +90,39 @@ OK
 ```
 
 ### Bad Request
-Bad request.  Check with Data Cortex documentation and verify that you are sending all required fields and valid data types in those fields.  Production clients should treat this as a fatal error and not retry the request.
+
+Bad request. Check with Data Cortex documentation and verify that you are sending all required fields and valid data types in those fields. Production clients should treat this as a fatal error and not retry the request.
 
 ```
 HTTP/1.1 400 Bad Request
 ```
 
 ### Auth Failure
-Bad API key.  Check with Data Cortex and verify your API key. Production clients should treat this as a fatal error and not retry the request.
+
+Bad API key. Check with Data Cortex and verify your API key. Production clients should treat this as a fatal error and not retry the request.
 
 ```
 HTTP/1.1 403 Forbidden
 ```
 
 ### Transaction Repeated
-This transaction has already been recorded. This indicated you previously sent this set of events and they were successfully processed.  You should treat this as success.
+
+This transaction has already been recorded. This indicated you previously sent this set of events and they were successfully processed. You should treat this as success.
 
 ```
 HTTP/1.1 409 Conflict
 ```
 
 ### Request Entity Too Large
-This request exceeded the maximum size.  Current maximum is set at 50MB.
+
+This request exceeded the maximum size. Current maximum is set at 50MB.
 
 ```
 HTTP/1.1 413 Request Entity Too Large
 ```
 
 ### Rate Limit Reached
+
 Too many simulations requests for this organization. This should be treated as a back-off to reduce concurrency.
 
 ```
@@ -117,6 +130,7 @@ HTTP/1.1 429 Rate Limit Reached
 ```
 
 ### All other error codes.
+
 Internal server error. Clients should treat these as soft errors and retry.
 
 ```
@@ -163,4 +177,3 @@ Connection: keep-alive
 
 OK
 ```
-

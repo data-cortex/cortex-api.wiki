@@ -1,15 +1,17 @@
-These endpoints all the management of applications and API keys used by the 
+These endpoints all the management of applications and API keys used by the
 data ingest endpoints.
 
 ## API Endpoint
+
 All calls are made on the standard report endpoint:
 
     https://report.data-cortex.com
 
 ## List Apps
+
 List all application for this organization.
 
-	GET /api/1/app
+    GET /api/1/app
 
 #### Request Arguments
 
@@ -28,14 +30,16 @@ List all application for this organization.
 - **api_key_list** - _list of string_ - List of API keys for this application
 
 <!-- -->
+
     403 Forbidden
 
 Not allowed to list that organizations applications.
 
 ## Create App
+
 Create a new application.
 
-	GET /api/1/app
+    GET /api/1/app
 
 #### Request Arguments
 
@@ -54,11 +58,12 @@ Create a new application.
 Not allowed to add an application that organization.
 
 ## Delete App
-Delete application.  Beward, this will remove any API keys associated with
-applications that are deleted.  If clients are still in the wild sending events
+
+Delete application. Beward, this will remove any API keys associated with
+applications that are deleted. If clients are still in the wild sending events
 with those API keys, future requests will be dropped.
 
-	DELETE /api/1/app/:app_id
+    DELETE /api/1/app/:app_id
 
 #### Request Arguments
 

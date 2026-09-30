@@ -53,6 +53,33 @@ match the organization the key belongs to.
 **err** - _string_ - "no_org_access" - The key is missing, invalid, or not bound
 to the requested organization.
 
+## Get Report App Info
+
+Return the identity of the report app key itself: the organization it is bound to
+and its name. This is the only endpoint that does **not** require `org_id` in the
+path, so a key holder can use it to discover which organization the key belongs
+to.
+
+    GET /api/1/report_app
+
+#### Request Arguments
+
+None (authenticated by the report app key).
+
+#### Responses
+
+    200 OK
+
+**org_id** - _number_ - Organization ID the key is bound to.
+
+**report_app_name** - _string_ - Name of the report app key.
+
+<!-- -->
+
+    403 Forbidden
+
+**err** - _string_ - "no_org_access" - The key is missing or invalid.
+
 ## Run Query
 
 Submit a SQL query for the organization. Identical queries are coalesced and

@@ -16,7 +16,7 @@ authenticates and which endpoints it may call.
 
 All calls are made on the standard report endpoint:
 
-    https://report.data-cortex.com
+    https://report-api-prod.data-cortex.com/
 
 ## Authentication
 
